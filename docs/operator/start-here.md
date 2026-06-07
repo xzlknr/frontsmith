@@ -24,6 +24,12 @@ Prepare an extension plan for consultation scheduling.
 
 Each run should return a clear formatted response, point to the generated files, and stop before sending, publishing, or connecting live providers unless the owner explicitly approves that action.
 
+Use this boundary when reviewing any generated output:
+
+- Drafts, previews, readiness checks, and local Markdown receipts are safe to prepare.
+- Sending email, publishing the website, changing DNS, posting publicly, exporting files, or connecting providers needs explicit owner approval first.
+- If you are unsure whether something is live, ask Codex to create a dry-run receipt and list the blocked action before proceeding.
+
 ## First Run
 
 For your business, give Codex the basic facts:
